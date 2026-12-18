@@ -62,4 +62,5 @@ Student_Performance_Analysis/
 The project uses 500 sample student records generated using Python and NumPy.
 
 ## Author
-Add your name here.
+Harika
+
